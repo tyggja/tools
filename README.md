@@ -10,10 +10,14 @@ This repository is public and holds code only.
 
 ## Versions
 
-Releases are tagged for the whole repository (`v1.0.0`, `v1.1.0`, and so on). A page loads a file at one tag:
+A page loads a file at one exact commit, so a later change here never alters a page that is already in use:
 
 ```
-https://cdn.jsdelivr.net/gh/tyggja/tools@1.0.0/panel/panel.js
+https://cdn.jsdelivr.net/gh/tyggja/tools@<commit>/<tool>/<file>
 ```
 
-A tag is never moved once it is published. A change to any tool gets a new tag, so pages that load an older one keep working.
+| Tool | Version | Commit |
+| --- | --- | --- |
+| `panel/panel.js` | 1.0.0 | `b574666e855cb71d66f83c6bf008e34e9e3a34ee` |
+
+To release a change, commit it, then point new pages at the new commit. Pages that load an older commit keep working.

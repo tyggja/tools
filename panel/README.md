@@ -8,7 +8,7 @@ It is built for the inline HTML widgets in Claude chats. It takes its colors fro
 
 ```html
 <div id="tgp">The old mill · Day 2, dusk · Health 5/8</div>
-<script src="https://cdn.jsdelivr.net/gh/tyggja/tools@1.0.0/panel/panel.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/tyggja/tools@b574666e855cb71d66f83c6bf008e34e9e3a34ee/panel/panel.js"></script>
 <script>(window.TGPQ=window.TGPQ||[]).push({
   game: "Ashfall", icon: "flame", hue: "orange",
   when: "Day 2, dusk",
